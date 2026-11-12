@@ -1,10 +1,9 @@
-//! Port of codon/parser/ast.h + codon/parser/ast/{node.h,attr.h,expr.{h,cpp},stmt.{h,cpp},
-//! codon_string.cpp}.
+//! debug_string.cpp}.
 
 pub mod arena;
 pub mod attr;
 pub mod children;
-pub mod codon_string;
+pub mod debug_string;
 pub mod expr;
 pub mod python_string;
 pub mod serial;

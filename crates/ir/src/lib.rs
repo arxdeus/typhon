@@ -1,5 +1,5 @@
-//! typhon-ir: Rust port of the Codon IR (CIR) core (`codon/cir/*`, `cir/util/*`,
-//! `cir/dsl/nodes`, pass/analysis traits, OpenMP schedule, rewriter).
+//! typhon-ir: the Typhon IR core (nodes, types, module, util, pass/analysis traits,
+//! OpenMP schedule, rewriter).
 
 pub mod attribute;
 pub mod base;
