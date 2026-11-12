@@ -1,4 +1,4 @@
-//! debug_string.cpp}.
+//! AST node definitions, arena, printers and serialization.
 
 pub mod arena;
 pub mod attr;
